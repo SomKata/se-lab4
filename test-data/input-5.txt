@@ -1,0 +1,5 @@
+GT4500,1,1,1,0
+#ha success, akkor a secondary tüzelt először
+#ha fail, akkor a primary próbált tüzelni először
+TORPEDO,SINGLE
+TORPEDO,SINGLE
